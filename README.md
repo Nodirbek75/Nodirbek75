@@ -21,7 +21,7 @@ I specialize in:
 
 ## Tech Stack
 
-React Native • TypeScript • React • GraphQL • Apollo Client • Firebase • Redux • Node.js • Frappe • ERPNext
+React Native • TypeScript • React • Next.js • GraphQL • Apollo Client • Firebase • Redux • Node.js • Frappe • ERPNext
 
 ## Connect
 
